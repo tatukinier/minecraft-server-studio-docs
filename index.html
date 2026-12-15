@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="An independent Windows desktop project for setting up and running Minecraft Java Edition servers. Project overview in English and Japanese.">
+<meta name="referrer" content="no-referrer">
+<title>Minecraft Server Studio — Project overview</title>
+<style>
+*{box-sizing:border-box}
+:root{--paper:#f5f6ed;--ink:#153934;--green:#145d4c;--line:#c7d5c8;--muted:#43615a}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.62 system-ui,"Yu Gothic UI",Meiryo,sans-serif}
+main,header,footer{width:min(1120px,90%);margin:auto}
+header,nav,.brand{display:flex;align-items:center;gap:1rem}
+header{justify-content:space-between;border-bottom:1px solid var(--line);padding:1.3rem 0}
+.brand{gap:.65rem;letter-spacing:-.025em;font-weight:760}
+nav{font-size:.88rem;font-weight:650}
+a{color:var(--green);text-underline-offset:.28em}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:3px solid #b75520;outline-offset:5px}
+.hero{display:grid;grid-template-columns:1.18fr 1fr;align-items:center;gap:4%;padding:clamp(2.3rem,6vw,5rem) 0}
+.label,.number{color:var(--green);text-transform:uppercase;font-size:.77rem;font-weight:750;letter-spacing:.14em}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(3.1rem,6.45vw,5.55rem);font-weight:750;line-height:1.01;letter-spacing:-.066em;margin:1.12rem 0 1.35rem}
+.lead{font-size:clamp(1rem,1.6vw,1.22rem);color:var(--muted);max-width:48ch}
+.landscape{width:100%;height:auto;display:block;border-radius:1.25rem}
+h2{margin:0 0 1.15rem;font-size:clamp(1.6rem,3.2vw,2.22rem);line-height:1.22;letter-spacing:-.035em}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:3.5%}
+article{border-top:1px solid var(--line);padding:1.25rem 0}
+h3{font-size:1.25rem;letter-spacing:-.025em;margin:.25rem 0 .42rem}
+article p,footer{color:var(--muted)}
+aside{background:var(--ink);color:#f5fbec;border-radius:1.25rem;padding:clamp(1.4rem,4.5vw,3.3rem);margin:2.1rem 0}
+aside .label{color:#b6e9b2}
+aside h2{margin:.65rem 0 1rem}
+aside p{max-width:84ch}
+aside p+p{margin-top:.75rem}
+.notes{display:grid;grid-template-columns:1fr 1fr;gap:5%;font-size:.96rem}
+.notes strong{display:block;margin-bottom:.3rem}
+footer{font-size:.83rem;padding:1.5rem 0 2.2rem;border-top:1px solid var(--line);margin-top:2.5rem}
+.ja,#ja:target~main .en,#ja:target~header .en,#ja:target~footer .en{display:none}
+#ja:target~main .ja,#ja:target~header .ja,#ja:target~footer .ja{display:block}
+[lang=ja]{line-break:strict;overflow-wrap:anywhere}
+@media(max-width:760px){
+body{font-size:16px}
+.hero,.steps,.notes{grid-template-columns:1fr;gap:0}
+.hero{padding:2.15rem 0;gap:1.65rem}
+h1{font-size:clamp(2.5rem,11.6vw,4.6rem)}
+.landscape{max-width:500px;justify-self:center}
+.notes{gap:1.2rem}
+header{gap:.6rem}
+.brand{font-size:.93rem}
+aside{margin:1rem 0 2rem}
+}
+</style>
+</head>
+<body>
+<div id="ja"></div>
+<header id="en">
+<div class="brand">
+<svg aria-hidden="true" width="32" height="32" viewBox="0 0 32 32" fill="none">
+<rect width="32" height="32" rx="8" fill="#145d4c"/><path d="M6 21v-5h5v-5h5v5h5v5h5" stroke="#e6f5c9" stroke-width="3"/><circle cx="23" cy="9" r="3" fill="#ffbe79"/>
+</svg>Server Studio</div>
+<nav aria-label="Language">
+<a class="en" href="#ja" hreflang="ja" lang="ja">日本語</a>
+<a class="ja" href="#en" hreflang="en">English</a>
+</nav>
+</header>
+<main>
+<section class="hero">
+<div>
+<div class="label">Windows 11 · Java Edition</div>
+<h1>Minecraft<br>Server Studio</h1>
+<p class="lead en">Set up a Forge server from a modpack profile, review its mods and keep a backup before your next update. A desktop preview with a Japanese interface.</p>
+<p class="lead ja" lang="ja">プロファイル ZIP から Forge サーバーを作成。MOD の確認から更新前のバックアップまで、日本語の画面で管理できる Windows 向けの開発版です。</p>
+</div>
+<svg class="landscape" viewBox="0 0 480 368" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<rect width="480" height="368" fill="#b7e2d7"/>
+<circle cx="363" cy="95" r="51" fill="#ffe0a1"/>
+<path fill="#eff6df" d="M0 89h43V73h38V58h32v14h44v13h28v10H0zm324 36h43v-9h49v-14h42v15h22v12H324z"/>
+<path fill="#82beaa" d="M0 177h39v-28h29v-26h34v18h26v29h32v18h66v-26h46v-31h36v32h27v16h28v21h32v-23h38v-24h47v215H0z"/>
+<path fill="#489780" d="M0 212h56v31h53v-26h31v-23h33v-13h50v19h70v23h65v-15h41v-19h38v-15h43v194H0z"/>
+<path fill="#205e50" d="M0 260h48v17h58v-15h60v20h111v-16h72v-24h63v-17h68v143H0z"/>
+<path fill="#123b36" d="M0 313h76v-14h92v-20h145v12h60v-11h73v17h34v71H0z"/>
+<g fill="#123b36"><path d="M48 290v-37H24l22-33H32l22-38 22 38H63l22 33H60v37zm353-26v-28h-19l17-26h-11l18-30 18 30h-11l18 26h-20v28z"/></g>
+<ellipse cx="231" cy="303" rx="122" ry="16" fill="#0b2826"/>
+<g stroke="#123b36" stroke-width="5" stroke-linejoin="round">
+<path d="M140 120l53-24h139v175l-51 30H140z" fill="#669886"/>
+<path d="M140 120l53-24h139l-51 24z" fill="#f3f6dc"/>
+<path d="M140 120h141v181H140z" fill="#ecf4d8"/>
+<path d="M140 180h141l51-25m-192 85h141l51-27" fill="none"/>
+</g>
+<g fill="#205e50"><rect x="157" y="143" width="67" height="12" rx="3"/><rect x="157" y="203" width="67" height="12" rx="3"/><rect x="157" y="263" width="67" height="12" rx="3"/></g>
+<g fill="#3a9879"><circle cx="254" cy="149" r="8"/><circle cx="254" cy="209" r="8"/></g>
+<circle cx="254" cy="269" r="8" fill="#e18a47"/>
+</svg>
+</section>
+<section class="en">
+<h2>From profile to running server</h2>
+<div class="steps">
+<article><span class="number">01</span><h3>Build a profile</h3><p>Choose Vanilla or Forge and set the Java runtime and memory. Each server gets its own directory. The owner reviews the Minecraft EULA before launch.</p></article>
+<article><span class="number">02</span><h3>Review the mods</h3><p>Inspect dependencies and compatibility. When a mod's role on a dedicated server is unclear, the owner decides how to handle it.</p></article>
+<article><span class="number">03</span><h3>Run and recover</h3><p>Read the console, schedule restarts and restore backups. Manage a second Windows PC remotely. Closing the window leaves the server running.</p></article>
+</div>
+<aside>
+<span class="label">In development</span>
+<h2>CurseForge integration</h2>
+<p>The proposed API integration lets an owner search for mods and packs, resolve files from a manifest and check for updates on request. It respects authors' distribution settings and points to the original project page when a file cannot be downloaded automatically.</p>
+<p>Testing has used mock responses. Live access requires approval. The project runs no public mod mirror and has no plans for monetization.</p>
+</aside>
+<div class="notes"><p><strong>Preview environment</strong>Windows 11 x64, Java 17, Minecraft 1.20.1 and Forge 47.4.10 or 47.4.28.</p><p><strong>Project information only</strong>The application and source code are private. This page does not distribute mods, game files or installers.</p></div>
+</section>
+<section class="ja" lang="ja">
+<h2>サーバーの構築から運営まで</h2>
+<div class="steps">
+<article><span class="number">01</span><h3>環境を作る</h3><p>Vanilla または Forge を選び、Java とメモリを設定。サーバーごとに保存先を分け、初回起動前に利用者が Minecraft の EULA を確認して同意します。</p></article>
+<article><span class="number">02</span><h3>MOD を確認する</h3><p>依存関係や対応バージョンを確認します。専用サーバーに必要か判断できない MOD は、利用者が扱いを決めます。</p></article>
+<article><span class="number">03</span><h3>運営と復元</h3><p>コンソールの確認、再起動の予約、バックアップの復元に対応。別の Windows PC も管理でき、画面を閉じてもサーバーは動き続けます。</p></article>
+</div>
+<aside>
+<span class="label">開発中</span>
+<h2>CurseForge との連携</h2>
+<p>利用者の操作に応じた MOD や MOD パックの検索、マニフェストからのファイル照合、更新確認を予定しています。作者の配布設定に従い、自動取得できない場合は公式プロジェクトページへ案内します。</p>
+<p>現在は模擬応答で検証しており、実際の API 利用には承認が必要です。MOD のミラー配布は行わず、収益化の予定もありません。</p>
+</aside>
+<div class="notes"><p><strong>開発版の検証環境</strong>Windows 11 x64、Java 17、Minecraft 1.20.1、Forge 47.4.10 または 47.4.28。</p><p><strong>公開範囲</strong>このページはプロジェクトの紹介用です。アプリ本体とソースコードは非公開です。MOD やゲームファイルの配布も行いません。</p></div>
+</section>
+</main>
+<footer>
+<p class="en">An unofficial project. Not approved by or associated with Mojang or Microsoft. Independent of Minecraft Forge, CurseForge and Overwolf.</p>
+<p class="ja" lang="ja">本プロジェクトは非公式です。Mojang、Microsoft、Minecraft Forge、CurseForge、Overwolf との提携・公認関係はありません。</p>
+</footer>
+</body>
+</html>
